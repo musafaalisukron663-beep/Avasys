@@ -1,0 +1,6 @@
+{
+  "name": "afasys",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
