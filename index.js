@@ -8,7 +8,7 @@ async function connectToWhatsApp() {
   const sock = makeWASocket({
     auth: state,
     usePairingCode: true,
-    phoneNumber:6282326919029
+    phoneNumber:'6282326919029'
   });
 
   sock.ev.on('creds.update', saveCreds);
