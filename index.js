@@ -7,7 +7,8 @@ async function connectToWhatsApp() {
   const { state, saveCreds } = await useMultiFileAuthState('baileys_auth_info');
   const sock = makeWASocket({
     auth: state,
-    printQRInTerminal: true,
+    usePairingCode: true,
+    phoneNumber: "6282326919029"
   });
 
   sock.ev.on('creds.update', saveCreds);
