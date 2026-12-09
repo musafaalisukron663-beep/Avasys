@@ -1,6 +1,9 @@
 {
-  "name": "afasys",
-  "scripts": {
-    "start": "node index.js"
-  }
+"name": "bot-afasys",
+"version": "1.0.0",
+"main": "index.js",
+"dependencies": {
+"baileys": "^6.7.6",
+"express": "^4.19.2"
+}
 }
